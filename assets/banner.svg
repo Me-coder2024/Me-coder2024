@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" font-family="Arial,sans-serif" fill="white"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#777"/><stop offset=".71" stop-color="#fafafa"/></linearGradient><linearGradient id="river" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#555"/></linearGradient></defs>
+<rect width="1200" height="350" fill="url(#sky)"/>
+<circle cx="928" cy="166" r="39" opacity=".55"/>
+<path fill="#888" d="M0 240L240 201 379 243 540 218 608 239 777 194 865 220 956 202 1200 246V350H0"/>
+<path fill="#494949" d="M0 212Q127 172 255 224T526 241Q671 206 810 242T1200 189V350H0"/>
+<path fill="#222" d="M0 250Q260 168 451 246Q580 270 740 245T1200 230V350H0"/>
+<path fill="url(#river)" d="M610 248Q809 252 655 268T620 300Q790 321 660 350H310Q389 325 536 311T538 288Q455 275 612 264T610 248"/>
+<path fill="#050505" d="M0 238Q99 201 161 187Q197 179 256 219T479 277Q320 290 224 350H0M1200 175Q1111 211 1037 215T821 289Q976 283 1084 350H1200"/>
+<path fill="#111" d="M0 264Q255 248 407 292L176 350H0M1200 223Q1008 234 766 350H1200"/>
+<g text-anchor="middle" font-family="monospace" fill="#111" font-size="35"><text x="600" y="116">Welcome to Krish Kumar Gupta’s GitHub</text><text x="600" y="162">&lt;/&gt;</text></g></svg>

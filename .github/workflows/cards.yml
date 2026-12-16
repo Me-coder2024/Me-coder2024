@@ -1,0 +1,35 @@
+name: Update portfolio cards
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the last 31 days
+        run: python3 activity.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refresh streak if available
+        run: |
+          if curl -fsSL --max-time 40 'https://streak-stats.demolab.com/?user=Me-coder2024&theme=highcontrast&fire=FFFFFF&ring=FFFFFF&currStreakLabel=FFFFFF' -o /tmp/card.svg && grep -q 'Longest Streak' /tmp/card.svg && python3 -c "import xml.etree.ElementTree as ET; ET.parse('/tmp/card.svg')"; then
+            sed 's/opacity: 0; animation:/opacity: 1; animation:/g;s/animation: currstreak 0.6s linear forwards/opacity: 1/g' /tmp/card.svg > assets/streak.svg
+          fi
+      - uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        continue-on-error: true
+        with:
+          card: stats
+          options: username=Me-coder2024&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&border_color=bebebe&custom_title=Krish%27s%20GitHub%20Stats
+          path: assets/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+      - name: Save cards
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg assets/streak.svg assets/stats.svg
+          git diff --cached --quiet || (git commit -m 'Refresh profile cards' && git push)

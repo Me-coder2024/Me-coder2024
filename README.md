@@ -1,23 +1,26 @@
-# 💫 About Me:
-I'm a student at Parul University. <br>My name is Krish Kumar Gupta. <br>I'm enthusiastic about computer science and robotics. <br>I've led and won various competitions, including science exhibitions and coding competitions.<br>My future goal is to explore more and maintain a winning streak in hackathons.<br>
+<img src="assets/banner.svg" width="100%" alt="Welcome to Krish Kumar Gupta’s GitHub &lt;/&gt;">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/krish-kumar-gupta-460488335) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:me.coder.in@gmail.com) 
+<p align="center"><a href="https://www.linkedin.com/in/krish-kumar-gupta-460488335/"><img src="assets/linkedin.svg" height="25" alt="LinkedIn"></a> <a href="https://www.kaggle.com/krishkumargupta03"><img src="assets/kaggle.svg" height="25" alt="Kaggle"></a> <a href="https://leetcode.com/u/krish_0305/"><img src="assets/leetcode.svg" height="25" alt="LeetCode"></a> <a href="https://codolio.com/profile/Krish_0305"><img src="assets/codolio.svg" height="25" alt="Codolio"></a> <a href="https://snapai.live/"><img src="assets/snapai.svg" height="25" alt="SnapAI"></a></p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Me-coder2024&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Me-coder2024&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Me-coder2024&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<h2 align="center"><em>About me</em></h2>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Me-coder2024&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+<img align="right" src="assets/orbit.svg" width="26%" alt="An astronaut floating among stars">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I'm **Krish Kumar Gupta**. I founded [SnapAI](https://snapai.live/) and study computer science at Parul University. I work on computer vision and machine learning, from comparing models in a notebook to debugging them in the field.
 
----
-[![](https://visitcount.itsvg.in/api?id=Me-coder2024&icon=0&color=0)](https://visitcount.itsvg.in)
+For [NagarSeva](https://github.com/Me-coder2024/Nagarseva-Deployment), I worked on mobile and web models that flag civic issues in photos. During four field tests, I helped municipal staff troubleshoot predictions.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center"><em>Software Developer Intern · Parul University<br>Built a dissertation title checker for pharmacy students</em></p>
+
+<br clear="all">
+
+<h2 align="center"><em>Technologies</em></h2>
+
+<p align="center"><img src="assets/python.svg" height="25" alt="Python"> <img src="assets/pytorch.svg" height="25" alt="PyTorch"> <img src="assets/tensorflow.svg" height="25" alt="TensorFlow"> <img src="assets/scikit-learn.svg" height="25" alt="scikit-learn"> <img src="assets/opencv.svg" height="25" alt="OpenCV"> <img src="assets/yolo.svg" height="25" alt="YOLO"><br>
+<img src="assets/fastapi.svg" height="25" alt="FastAPI"> <img src="assets/typescript.svg" height="25" alt="TypeScript"> <img src="assets/react.svg" height="25" alt="React"> <img src="assets/next.js.svg" height="25" alt="Next.js"> <img src="assets/postgresql.svg" height="25" alt="PostgreSQL"> <img src="assets/git.svg" height="25" alt="Git"></p>
+
+<h2 align="center"><em>Statistics</em></h2>
+
+<p align="center"><img width="49%" src="assets/stats.svg" alt="GitHub statistics"> <img width="49%" src="assets/streak.svg" alt="Contribution streak"></p>
+
+<img width="100%" src="assets/activity.svg" alt="Daily GitHub contributions over the last 31 days">
